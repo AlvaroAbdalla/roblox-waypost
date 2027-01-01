@@ -1,0 +1,4 @@
+build/
+*.rbxl.lock
+roblox.yml
+roblox.toml
